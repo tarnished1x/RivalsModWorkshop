@@ -6,9 +6,10 @@ a windows app for making and managing marvel rivals mods. it does skin recolors,
 vfx recolors, a crash finder, a crosshair maker and a mod manager with backups and
 on/off sets. everything runs on your own pc, nothing gets uploaded anywhere.
 
-heads up first: game mods break marvel rivals' rules and CAN get your account
+heads up first: game mods CAN break rivals rules and CAN get your account
 banned. use this at your own risk and only with content youre allowed to use. im
-not responsible for what happens to your account.
+not responsible for what happens to your account. so far mods have been in the grey zone
+but that could change at any time.
 
 if you need any help join the discord: https://discord.gg/fUPqUCVKwx
 
