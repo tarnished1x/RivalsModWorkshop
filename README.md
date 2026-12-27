@@ -10,6 +10,7 @@ heads up first: game mods break marvel rivals' rules and CAN get your account
 banned. use this at your own risk and only with content youre allowed to use. im
 not responsible for what happens to your account.
 
+if you need any help join the discord: https://discord.gg/fUPqUCVKwx
 
 what you need
 -------------
