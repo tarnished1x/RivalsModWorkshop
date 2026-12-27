@@ -2,7 +2,7 @@
 mod workshop
 by a6ysswalker
 
-a windows app for making and managing marvel rivals mods. it does skin recolors,
+an app for making and managing marvel rivals mods. it does skin recolors,
 vfx recolors, a crash finder, a crosshair maker and a mod manager with backups and
 on/off sets. everything runs on your own pc, nothing gets uploaded anywhere.
 
