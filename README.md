@@ -12,6 +12,9 @@ not responsible for what happens to your account.
 
 if you need any help join the discord: https://discord.gg/fUPqUCVKwx
 
+unsigned open source tool, may trigger false positives: https://www.virustotal.com/gui/file/ab27ffe1b187fc762f0d15a7ab867f7de85d949df770bedfeb5930472b4fe878?nocache=1
+
+
 what you need
 -------------
 - windows 10 or 11, 64 bit
